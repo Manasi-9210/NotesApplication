@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="6dp"
+    app:cardElevation="2dp"
+    android:clickable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="110dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            tools:ignore="ExtraText">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sangli"
+                android:textStyle="bold"
+                android:textSize="18dp"
+                android:textColor="@color/depp_blue"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="10dp"
+                android:id="@+id/tvTitle"/>
+
+            <TextView
+                android:textStyle="normal"
+                android:textSize="16dp"
+                android:textColor="@color/black"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="10dp"
+                android:id="@+id/tvDescription"
+                android:maxLines="3"
+                android:layout_marginRight="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sangli is a metropolitan town and the headquarters of Sangli District in Maharashtra, in south-western India. It has earned the nickname Turmeric City of India for being the hub of the Asia's largest production and trade of this spice. Sangli is situated on the banks of river Krishna and houses many sugar factories."
+                />
+
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

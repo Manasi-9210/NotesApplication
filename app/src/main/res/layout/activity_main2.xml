@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity2">
+
+    <TextView
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:textSize="22sp"
+        android:text="Add Notes"
+        android:textColor="@color/depp_blue"
+        android:textStyle="bold"
+        android:layout_marginLeft="25dp"/>
+
+    <EditText
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:elevation="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity="top"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/edit_shape"
+        android:hint="Title"
+        android:inputType="textPersonName"
+        android:id="@+id/edittext1"
+        android:paddingTop="10dp"
+        android:paddingLeft="10dp"
+        android:textColor="@color/depp_blue"
+        android:textColorHint="@color/depp_blue"/>
+
+    <EditText
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:elevation="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:gravity="top"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/edit_shape"
+        android:paddingTop="10dp"
+        android:hint="Description"
+        android:inputType="textPersonName"
+        android:id="@+id/edittext2"
+        android:paddingLeft="10dp"
+        android:textColor="@color/depp_blue"
+        android:textColorHint="@color/depp_blue"/>
+
+    <Button
+        android:id="@+id/button"
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:elevation="2dp"
+        android:text="Add Notes..."
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/edit_shape"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"/>
+</LinearLayout>
